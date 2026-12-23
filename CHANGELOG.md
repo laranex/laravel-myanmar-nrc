@@ -2,7 +2,7 @@
 
 All notable changes to `laravel-myanmar-nrc` will be documented in this file
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 There is no v3.0.0: every Laranex package moved to v4.0.0 together, so this release follows v2.0.0 directly.
 
